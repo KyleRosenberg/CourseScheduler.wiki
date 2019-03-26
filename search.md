@@ -8,10 +8,10 @@
 * GET
   * None
 * POST
- * TBD
+  * TBD
 
 ## Outputs
 * GET
- * HTML for the search page
+  * HTML for the search page
 * POST
   * TBD
