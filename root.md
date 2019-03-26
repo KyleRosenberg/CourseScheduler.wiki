@@ -1,10 +1,10 @@
 # / (root)
 
-## Methods:
+## Methods
 * GET
 
-Inputs:
-* None
+## Inputs
+ None
 
-Outputs:
-* HTML for the home page
+## Outputs
+ HTML for the home page
