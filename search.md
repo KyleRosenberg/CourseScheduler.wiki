@@ -6,7 +6,7 @@
 
 ## Inputs:
 * GET
- * None
+  * None
 * POST
  * TBD
 
@@ -14,4 +14,4 @@
 * GET
  * HTML for the search page
 * POST
- * TBD
+  * TBD
