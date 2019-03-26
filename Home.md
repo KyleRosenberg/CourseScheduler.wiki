@@ -1,0 +1,6 @@
+# Documentation
+
+Endpoints
+* /
+* /help
+* /search
