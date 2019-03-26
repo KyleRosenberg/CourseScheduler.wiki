@@ -4,14 +4,14 @@
 * GET
 * POST
 
-## Inputs:
-* GET
+## Inputs
+### GET
   * None
-* POST
+### POST
   * TBD
 
 ## Outputs
-* GET
+### GET
   * HTML for the search page
-* POST
+### POST
   * TBD
