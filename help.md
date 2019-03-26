@@ -1,10 +1,10 @@
 # /help
 
-## Methods:
+## Methods
 * GET
 
-## Inputs:
-* None
+## Inputs
+ None
 
-## Outputs:
-* HTML for the help page
+## Outputs
+ HTML for the help page
