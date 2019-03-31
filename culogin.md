@@ -1,7 +1,7 @@
 # /culogin
 
 ## Methods
-* 
+* POST
 
 ## Inputs
 *
