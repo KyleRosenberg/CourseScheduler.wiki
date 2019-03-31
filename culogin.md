@@ -4,6 +4,6 @@
 * POST
 
 ## Inputs
-*
+
 
 ## Outputs
